@@ -29,14 +29,14 @@ export default function Navbar() {
                 <Link href="/" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: 10 }}>
                     <div style={{
                         width: 36, height: 36, borderRadius: '50%',
-                        background: 'linear-gradient(135deg, #22c55e, #16a34a)',
+                        background: 'linear-gradient(135deg, #00a99d, #108089)',
                         display: 'flex', alignItems: 'center', justifyContent: 'center',
-                        boxShadow: '0 0 16px rgba(34,197,94,0.4)',
+                        boxShadow: '0 0 16px rgba(0,169,157,0.5)',
                     }}>
                         <Leaf size={18} color="white" />
                     </div>
                     <span style={{ fontFamily: 'Nunito', fontWeight: 900, fontSize: '1.1rem', color: 'white' }}>
-                        Nutri<span style={{ color: '#4ade80' }}>Quest</span>
+                        Nutri<span style={{ color: '#00a99d' }}>Quest</span>
                     </span>
                 </Link>
 
@@ -53,9 +53,9 @@ export default function Navbar() {
                                         display: 'flex', alignItems: 'center', gap: 7,
                                         padding: '8px 16px', borderRadius: 'var(--radius-full)',
                                         fontWeight: 700, fontSize: '0.9rem',
-                                        color: active ? '#4ade80' : 'var(--text-secondary)',
-                                        background: active ? 'rgba(34,197,94,0.12)' : 'transparent',
-                                        border: active ? '1px solid rgba(34,197,94,0.25)' : '1px solid transparent',
+                                        color: active ? '#00a99d' : 'var(--text-secondary)',
+                                        background: active ? 'rgba(0,169,157,0.12)' : 'transparent',
+                                        border: active ? '1px solid rgba(0,169,157,0.3)' : '1px solid transparent',
                                         transition: 'all 0.2s ease',
                                     }}
                                 >
@@ -105,8 +105,8 @@ export default function Navbar() {
                                             display: 'flex', alignItems: 'center', gap: 12,
                                             padding: '12px 16px', borderRadius: 'var(--radius-md)',
                                             fontWeight: 700, fontSize: '0.95rem',
-                                            color: active ? '#4ade80' : 'var(--text-secondary)',
-                                            background: active ? 'rgba(34,197,94,0.12)' : 'rgba(255,255,255,0.03)',
+                                            color: active ? '#00a99d' : 'var(--text-secondary)',
+                                            background: active ? 'rgba(0,169,157,0.12)' : 'rgba(255,255,255,0.03)',
                                         }}>
                                             <Icon size={18} />
                                             {label}

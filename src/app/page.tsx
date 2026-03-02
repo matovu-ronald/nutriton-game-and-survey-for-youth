@@ -14,7 +14,7 @@ const features = [
     emoji: '🎮',
     title: 'Nutrition Quest Game',
     desc: 'Sort foods into groups, answer quiz questions, and build a balanced plate — all in one adventure!',
-    color: '#22c55e',
+    color: '#00a99d',
     href: '/game',
     badge: 'Play Now',
   },
@@ -22,7 +22,7 @@ const features = [
     emoji: '📋',
     title: 'National Dialogue Survey',
     desc: 'Share your views on food access, school meals, and nutrition policy. Your voice shapes national decisions!',
-    color: '#8b5cf6',
+    color: '#e97717',
     href: '/survey',
     badge: 'Take Survey',
   },
@@ -30,7 +30,7 @@ const features = [
     emoji: '📊',
     title: 'Live Results Dashboard',
     desc: 'See aggregated views from youth across regions. Explore the data driving nutrition dialogues.',
-    color: '#f97316',
+    color: '#03833b',
     href: '/results',
     badge: 'View Data',
   },
@@ -54,9 +54,9 @@ export default function HomePage() {
         background: 'var(--gradient-hero)',
       }}>
         {/* Glow orbs */}
-        <div className="glow-orb" style={{ width: 500, height: 500, background: '#22c55e', top: -100, left: -150 }} />
-        <div className="glow-orb" style={{ width: 400, height: 400, background: '#8b5cf6', bottom: -100, right: -100 }} />
-        <div className="glow-orb" style={{ width: 300, height: 300, background: '#f97316', top: '30%', right: '10%' }} />
+        <div className="glow-orb" style={{ width: 500, height: 500, background: '#00a99d', top: -100, left: -150 }} />
+        <div className="glow-orb" style={{ width: 400, height: 400, background: '#e97717', bottom: -100, right: -100 }} />
+        <div className="glow-orb" style={{ width: 300, height: 300, background: '#03833b', top: '30%', right: '10%' }} />
 
         {/* Floating food emojis */}
         {foodEmojis.map((emoji, i) => (
@@ -106,7 +106,7 @@ export default function HomePage() {
             <br />
             <span style={{ color: 'white' }}>Play Hard.</span>
             <br />
-            <span className="text-gradient-purple">Shape Policy.</span>
+            <span className="text-gradient-orange">Shape Policy.</span>
           </h1>
 
           <p style={{
@@ -155,7 +155,7 @@ export default function HomePage() {
           {stats.map(({ value, label, icon: Icon }) => (
             <div key={label} style={{ textAlign: 'center' }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, marginBottom: 4 }}>
-                <Icon size={16} color="var(--green-400)" />
+                <Icon size={16} color="#00a99d" />
                 <span style={{ fontSize: '1.8rem', fontWeight: 900, color: 'white' }}>{value}</span>
               </div>
               <p style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', fontWeight: 600 }}>{label}</p>
@@ -231,7 +231,7 @@ export default function HomePage() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <span className="badge badge-orange" style={{ marginBottom: 16 }}>📢 Why It Matters</span>
+              <span className="badge badge-orange" style={{ marginBottom: 16 }}>📢 Why It Matters · SUN Civil Society Network</span>
               <h2 style={{ fontSize: 'clamp(1.6rem, 3vw, 2.4rem)', fontWeight: 900, marginBottom: 20, lineHeight: 1.2 }}>
                 Youth Voices Drive <span className="text-gradient-green">Nutrition Policy</span>
               </h2>
@@ -255,14 +255,14 @@ export default function HomePage() {
               style={{ display: 'flex', flexDirection: 'column', gap: 16 }}
             >
               {[
-                { stat: '44%', desc: 'of youth say healthy food is too expensive', emoji: '💸' },
-                { stat: '67%', desc: 'of teens don\'t eat enough vegetables daily', emoji: '🥦' },
-                { stat: '3x', desc: 'more likely to be healthy with nutrition education', emoji: '📚' },
-              ].map(({ stat, desc, emoji }) => (
+                { stat: '44%', desc: 'of youth say healthy food is too expensive', emoji: '💸', color: '#e97717' },
+                { stat: '67%', desc: 'of teens don\'t eat enough vegetables daily', emoji: '🥦', color: '#00a99d' },
+                { stat: '3x', desc: 'more likely to be healthy with nutrition education', emoji: '📚', color: '#03833b' },
+              ].map(({ stat, desc, emoji, color }) => (
                 <div key={stat} className="card" style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
                   <div style={{ fontSize: '2rem' }}>{emoji}</div>
                   <div>
-                    <div style={{ fontSize: '2rem', fontWeight: 900, color: 'var(--green-400)', lineHeight: 1 }}>{stat}</div>
+                    <div style={{ fontSize: '2rem', fontWeight: 900, color: color, lineHeight: 1 }}>{stat}</div>
                     <div style={{ color: 'var(--text-secondary)', fontWeight: 600, fontSize: '0.9rem' }}>{desc}</div>
                   </div>
                 </div>
@@ -280,8 +280,8 @@ export default function HomePage() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             style={{
-              background: 'linear-gradient(135deg, rgba(34,197,94,0.2), rgba(139,92,246,0.2))',
-              border: '1px solid rgba(34,197,94,0.3)',
+              background: 'linear-gradient(135deg, rgba(0,169,157,0.2), rgba(233,119,23,0.18))',
+              border: '1px solid rgba(0,169,157,0.35)',
               borderRadius: 'var(--radius-xl)',
               padding: '60px 40px',
               textAlign: 'center',
@@ -289,8 +289,8 @@ export default function HomePage() {
               overflow: 'hidden',
             }}
           >
-            <div className="glow-orb" style={{ width: 300, height: 300, background: '#22c55e', top: -150, left: -50, opacity: 0.2 }} />
-            <div className="glow-orb" style={{ width: 300, height: 300, background: '#8b5cf6', bottom: -150, right: -50, opacity: 0.2 }} />
+            <div className="glow-orb" style={{ width: 300, height: 300, background: '#00a99d', top: -150, left: -50, opacity: 0.2 }} />
+            <div className="glow-orb" style={{ width: 300, height: 300, background: '#e97717', bottom: -150, right: -50, opacity: 0.2 }} />
             <div style={{ position: 'relative', zIndex: 1 }}>
               <h2 style={{ fontSize: 'clamp(1.8rem, 4vw, 3rem)', fontWeight: 900, marginBottom: 16 }}>
                 Ready to Start Your <span className="text-gradient-green">Nutrition Journey?</span>
